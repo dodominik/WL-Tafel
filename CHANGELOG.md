@@ -1,6 +1,11 @@
 # Changelog
 
  
+## v1.4.3
+
+- Kurz auf den Taster GPIO 14 drücken, um tagsüber und im Nachtmodus zur nächsten Seite zu blättern. Langes Drücken öffnet weiterhin den Hotspot.
+
+ 
 ## v1.4.2
 
 - Die WLAN-Auswahlliste erscheint nach der ersten Suche, sobald Netze gefunden wurden. Der Konfigurator zeigt den Suchstatus und die Trefferzahl an. Nach der ersten Suche startet „WLAN-Netze aktualisieren“ eine neue Suche.
