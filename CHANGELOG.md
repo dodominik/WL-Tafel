@@ -1,6 +1,13 @@
 # Changelog
 
  
+## v1.3.1
+
+- „Verbindung hinzufügen“ und „Meine Tafel“ lassen sich einklappen. Der Pfeil der Farbauswahl sitzt auf Höhe des Farbfelds.
+- „Alles zurücksetzen“ löscht auch das gespeicherte WLAN. Die Tafel startet danach mit dem Einrichtungs-Hotspot.
+- Das Display zeigt während der Firmware-Installation die Zielversion und den Fortschritt an.
+
+ 
 ## v1.3.0
 
 - Einstellungen und Verbindungen lassen sich als JSON sichern, importieren und nach Bestätigung zurücksetzen. Die WLAN-Verbindung bleibt erhalten.
