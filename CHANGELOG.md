@@ -1,6 +1,11 @@
 # Changelog
 
  
+## v1.3.2
+
+- Liegt die nächste bekannte Fahrt mehr als 60 Minuten entfernt, erscheint ihre Uhrzeit zweizeilig im vorhandenen Zeitfeld. Ab 60 Minuten zeigt die Tafel wieder die regulären Abfahrtswerte.
+
+ 
 ## v1.3.1
 
 - „Verbindung hinzufügen“ und „Meine Tafel“ lassen sich einklappen. Der Pfeil der Farbauswahl sitzt auf Höhe des Farbfelds.
