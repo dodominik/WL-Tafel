@@ -24,11 +24,6 @@ jobs:
           asset="firmware/WL_tafel_firmware_${tag}_OTA.bin"
           test -s "$asset"
           awk '/^## /{if (++sections > 1) exit; next} sections' CHANGELOG.md > "$RUNNER_TEMP/notes.md"
-          if [[ "$tag" == v1.5.3 ]] && gh release view "$tag" >/dev/null 2>&1; then
-            gh release upload "$tag" "$asset" --clobber
-            gh release edit "$tag" --notes-file "$RUNNER_TEMP/notes.md"
-            exit 0
-          fi
           if ! gh release view "$tag" >/dev/null 2>&1; then
             gh release create "$tag" --draft --target "$GITHUB_SHA" --title "WL-Tafel $tag" --notes-file "$RUNNER_TEMP/notes.md"
           fi
