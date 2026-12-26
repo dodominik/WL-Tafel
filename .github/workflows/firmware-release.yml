@@ -1,0 +1,33 @@
+name: Firmware veröffentlichen
+on:
+  push:
+    branches: [main]
+    paths: ['firmware/WL_tafel_firmware_v*_OTA.bin']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Geprüfte OTA-Datei veröffentlichen
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          tag=$(sed -nE 's/^## (v[0-9]+\.[0-9]+\.[0-9]+)$/\1/p' CHANGELOG.md | head -n 1)
+          [[ "$tag" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          asset="firmware/WL_tafel_firmware_${tag}_OTA.bin"
+          test -s "$asset"
+          awk '/^## /{if (++sections > 1) exit; next} sections' CHANGELOG.md > "$RUNNER_TEMP/notes.md"
+          if ! gh release view "$tag" >/dev/null 2>&1; then
+            gh release create "$tag" --draft --target "$GITHUB_SHA" --title "WL-Tafel $tag" --notes-file "$RUNNER_TEMP/notes.md"
+          fi
+          if [[ $(gh release view "$tag" --json isDraft --jq .isDraft) == true ]]; then
+            gh release upload "$tag" "$asset" --clobber
+            gh release edit "$tag" --draft=false --latest --notes-file "$RUNNER_TEMP/notes.md"
+          fi
