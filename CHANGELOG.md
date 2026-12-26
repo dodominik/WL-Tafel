@@ -1,6 +1,12 @@
 # Changelog
 
  
+## v1.3.4
+
+- Abfahrtsabfragen richten sich pro Verbindung nach der nächsten bekannten Fahrt: bis zu 30 Minuten Abstand bei mehr als einer Stunde Wartezeit, bis zu eine Minute innerhalb der nächsten Stunde und 30 Sekunden in den letzten zehn Minuten. Im Nachtmodus sind die Abfragen mindestens eine Minute auseinander.
+- Fehlt eine Abfahrtszeit, wird nach einer Minute erneut geprüft. Bei langen Abständen bleibt die zuletzt gemeldete Fahrt auf der Tafel sichtbar.
+
+ 
 ## v1.3.3
 
 - Beschriftungen und Pfeile in einklappbaren Bereichen sind vertikal ausgerichtet. Das Kästchen für den Nachtmodus steht direkt neben dem Text. Die Favoriten und die Anpassung von Zielnamen werden unter „Meine Tafel“ erklärt.
