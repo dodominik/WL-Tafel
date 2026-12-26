@@ -1,6 +1,11 @@
 # Changelog
 
  
+## v1.3.5
+
+- „Abfahrt jetzt“ zeigt im Zahlenfeld abwechselnd ein Quadrat unten links und oben rechts. Jede Position bleibt zwei Sekunden sichtbar.
+
+ 
 ## v1.3.4
 
 - Abfahrtsabfragen richten sich pro Verbindung nach der nächsten bekannten Fahrt: bis zu 30 Minuten Abstand bei mehr als einer Stunde Wartezeit, bis zu eine Minute innerhalb der nächsten Stunde und 30 Sekunden in den letzten zehn Minuten. Im Nachtmodus sind die Abfragen mindestens eine Minute auseinander.
