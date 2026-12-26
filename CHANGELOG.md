@@ -1,6 +1,11 @@
 # Changelog
 
  
+## v1.5.1
+
+- Der Web-Konfigurator hat einen Button „Anleitung“. Die Tafel stellt die eigene, auch am Einrichtungs-Hotspot verfügbare Anleitungsseite bereit.
+
+ 
 ## v1.5.0
 
 - Pro Verbindung lässt sich eine Gehzeit einstellen. Die Tafel zeigt nur Abfahrten ab dieser Mindestzeit.
