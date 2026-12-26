@@ -1,6 +1,12 @@
 # Changelog
 
  
+## v1.4.2
+
+- Die WLAN-Auswahlliste erscheint nach der ersten Suche, sobald Netze gefunden wurden. Der Konfigurator zeigt den Suchstatus und die Trefferzahl an. Nach der ersten Suche startet „WLAN-Netze aktualisieren“ eine neue Suche.
+- „Netzwerk wählen“ bleibt als Hinweis im geschlossenen Menü und ist kein auswählbarer Eintrag.
+
+ 
 ## v1.4.1
 
 - Aktive Störungsmeldungen ersetzen die Abfahrtszeiten. Die Richtung bleibt sichtbar. Längere Texte erscheinen auf bis zu zwei Zeilen mit Laufschrift.
