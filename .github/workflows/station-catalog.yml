@@ -1,0 +1,34 @@
+name: Stationskatalog aktualisieren
+
+on:
+  schedule:
+    # Vor 01:00 Uhr Wiener Zeit, auch im Sommer.
+    - cron: '23 21 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: station-catalog
+
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+      - name: Katalog aus den öffentlichen Fahrplandaten erzeugen
+        run: python3 catalog/refresh_catalog.py catalog/stations.json.gz
+      - name: Katalog bei Änderungen veröffentlichen
+        run: |
+          if git diff --quiet -- catalog/stations.json.gz; then
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add catalog/stations.json.gz
+          git commit -m 'Stationskatalog aktualisieren'
+          git pull --rebase origin main
+          git push origin HEAD:main
