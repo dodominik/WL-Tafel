@@ -1,0 +1,31 @@
+name: Firmware-Archiv veröffentlichen
+on:
+  push:
+    branches: [main]
+    paths: ['archive/**']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          archive_release() {
+            local tag="$1"
+            shift
+            if ! gh release view "$tag" >/dev/null 2>&1; then
+              gh release create "$tag" "$@" --target "$GITHUB_SHA" --latest=false --title "WL-Tafel $tag · Archiv" --notes "Historische Originaldateien für WLAN-Update und USB-Erstinstallation."
+            fi
+          }
+          archive_release erstversion archive/wiener-linien-t-display-s3-{firmware,usb}.bin
+          for i in {0..10}; do
+            tag="v1.0.$i"
+            archive_release "$tag" archive/WL_tafel_firmware_${tag}_{OTA,USB}.bin
+          done
+          gh release upload v1.0.11 archive/WL_tafel_firmware_v1.0.11_USB.bin --clobber
