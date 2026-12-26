@@ -30,3 +30,4 @@ jobs:
           done
           archive_release v1.1.0 archive/WL_tafel_firmware_v1.1.0_{OTA,USB}.bin
           gh release edit v1.1.0 --latest=false --title "WL-Tafel v1.1.0" --notes "Erste Version mit GitHub-Updates und Changelog im Konfigurator. Für die HTTP-1.1-Korrektur v1.1.1 verwenden."
+          archive_release v1.3.2 firmware/WL_tafel_firmware_v1.3.2_OTA.bin archive/WL_tafel_firmware_v1.3.2_USB.bin

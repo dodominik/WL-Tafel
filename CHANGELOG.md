@@ -1,6 +1,14 @@
 # Changelog
 
  
+## v1.3.3
+
+- Beschriftungen und Pfeile in einklappbaren Bereichen sind vertikal ausgerichtet. Das Kästchen für den Nachtmodus steht direkt neben dem Text. Die Favoriten und die Anpassung von Zielnamen werden unter „Meine Tafel“ erklärt.
+- Weniger Hintergrundabfragen: größere Abfahrtsgruppen, längere Pausen zwischen den Abfragezyklen, seltenerer Abruf von Störungen und Zeitsynchronisation alle sechs Stunden. Nachts bleiben Abfahrtsabfragen im Minutentakt.
+- Das Display wartet länger zwischen Prüfungen, wenn keine Laufschrift aktiv ist. Unveränderte Einstellungen und regelmäßige Abfragen verursachen weiterhin keine Flash-Schreibzugriffe.
+- Enthält die zweizeilige Uhrzeit der ersten bekannten Fahrt bei mehr als 60 Minuten Wartezeit.
+
+ 
 ## v1.3.2
 
 - Liegt die nächste bekannte Fahrt mehr als 60 Minuten entfernt, erscheint ihre Uhrzeit zweizeilig im vorhandenen Zeitfeld. Ab 60 Minuten zeigt die Tafel wieder die regulären Abfahrtswerte.
