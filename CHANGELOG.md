@@ -1,5 +1,11 @@
 # Changelog
 
+ 
+## v1.1.2
+
+- Sehr kurze Laufschriften laufen langsamer. Mit zunehmendem Textüberhang steigt die Geschwindigkeit linear bis zur eingestellten Geschwindigkeit.
+- Der Button im Konfigurator heißt „Update suchen“.
+
 ## v1.1.1
 
 - Die Tafel lädt GitHub-Releaseinformationen über HTTP 1.1. Die Suche verarbeitet auch Antworten, die GitHub in mehreren Blöcken sendet.
