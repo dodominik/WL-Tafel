@@ -1,6 +1,11 @@
 # Changelog
 
  
+## v1.6.0
+
+- S‑Bahn-Stationen und Endziele lassen sich im Konfigurator auswählen. Die Tafel zeigt ÖBB-SCOTTY-Abfahrten mit Echtzeit, wenn verfügbar, sonst nach Fahrplan. Die Gehzeit gilt auch für S‑Bahnen.
+
+ 
 ## v1.5.3
 
 - Alle Bereiche starten geschlossen. Der WLAN-Status steht in Klammern.
