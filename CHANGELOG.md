@@ -5,7 +5,7 @@
 
 - Alle Bereiche starten geschlossen. Der WLAN-Status steht in Klammern.
 - Fünf Sekunden Druck auf die Spitze löschen das gespeicherte WLAN und starten die Einrichtung. Verbindungen und übrige Einstellungen bleiben erhalten.
-- Die Anzeigepalette umfasst jetzt 20 Farben mit kräftigeren Signalfarben und sanfteren Farbtönen.
+- Die Anzeigepalette umfasst jetzt 20 Farben mit kräftigeren Signalfarben und sanfteren Farbtönen. Die Farbauswahl ist nach Farbfamilien sortiert.
 
  
 ## v1.5.2
