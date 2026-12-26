@@ -1,6 +1,11 @@
 # Changelog
 
  
+## v1.4.5
+
+- Die Tafel sortiert innerhalb jeder Favoritengruppe nach der nächsten Abfahrt. Bei gleicher angezeigter Minute gilt die alphabetische Reihenfolge. Im Web bleiben die Gruppen alphabetisch sortiert.
+
+ 
 ## v1.4.4
 
 - Schieber reagieren auf waagerechtes Ziehen ab dem Griff. Kontrollkästchen reagieren auf direktes Antippen. Senkrechtes Wischen bleibt zum Scrollen verfügbar.
