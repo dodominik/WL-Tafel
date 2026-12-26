@@ -1,6 +1,11 @@
 # Changelog
 
  
+## v1.4.6
+
+- Einstellungsnamen stehen fett. Unterpunkte und Skalenbeschriftungen bleiben normal. Der Laufschriftregler zeigt wieder sieben Strichmarkierungen.
+
+ 
 ## v1.4.5
 
 - Die Tafel sortiert innerhalb jeder Favoritengruppe nach der nächsten Abfahrt. Bei gleicher angezeigter Minute gilt die alphabetische Reihenfolge. Im Web bleiben die Gruppen alphabetisch sortiert.
