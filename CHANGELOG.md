@@ -1,6 +1,12 @@
 # Changelog
 
  
+## v1.2.0
+
+- Drei farbige Favoritengruppen lassen sich als gemeinsame Kacheln zwischen einzelnen Verbindungen verschieben. In jeder Gruppe steht die nächste Abfahrt zuerst.
+- Beim Hinzufügen oder Speichern erscheint eine kurze Bestätigung.
+
+ 
 ## v1.1.2
 
 - Sehr kurze Laufschriften laufen langsamer. Mit zunehmendem Textüberhang steigt die Geschwindigkeit linear bis zur eingestellten Geschwindigkeit.
