@@ -1,6 +1,12 @@
 # Changelog
 
  
+## v1.4.0
+
+- Der Einrichtungsbildschirm zeigt die WLAN-Zugangsdaten als QR-Code und als Text. Im Web stehen gefundene 2,4-GHz-Netze in einer Auswahlliste.
+- Der optionale Schlafmodus schaltet Display und WLAN in einem einstellbaren Zeitfenster aus. Beide Taster wecken die Tafel für fünf Minuten. Bei aktivem Nachtmodus bleibt die Helligkeit reduziert.
+
+ 
 ## v1.3.8
 
 - Nachtmodus bleibt bei der Ersteinrichtung und nach dem Zurücksetzen standardmäßig von 00:00 bis 07:00 Uhr Wiener Zeit aktiv. Beim Speichern ohne Nachtmodus-Angaben bleibt die aktuelle Einstellung erhalten.
