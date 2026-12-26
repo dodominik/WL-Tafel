@@ -1,6 +1,12 @@
 # Changelog
 
  
+## v1.3.6
+
+- Der Richtungstext hat links und rechts denselben Spaltenabstand.
+- Die Personalisierung zeigt zusätzlich die tatsächlichen Fahrtziele aus den Abfahrtsdaten, einschließlich Zusätzen wie „U“ und abweichenden Endstationen.
+
+ 
 ## v1.3.5
 
 - „Abfahrt jetzt“ zeigt im Zahlenfeld abwechselnd ein Quadrat unten links und oben rechts. Jede Position bleibt zwei Sekunden sichtbar.
