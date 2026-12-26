@@ -1,6 +1,11 @@
 # Changelog
 
  
+## v1.3.7
+
+- Das Quadrat für „Abfahrt jetzt“ wechselt jede Sekunde zwischen unten links und oben rechts.
+
+ 
 ## v1.3.6
 
 - Der Richtungstext hat links und rechts denselben Spaltenabstand.
