@@ -1,6 +1,14 @@
 # Changelog
 
  
+## v1.3.0
+
+- Einstellungen und Verbindungen lassen sich als JSON sichern, importieren und nach Bestätigung zurücksetzen. Die WLAN-Verbindung bleibt erhalten.
+- Neue Standardwerte mit 67 Prozent Helligkeit, 3 Sekunden Seitenwechsel und Nachtmodus von 00:00 bis 07:00 Uhr.
+- Die letzte Trennlinie und der Seitenbalken bilden eine Fußzeile.
+- Identische Einstellungen und tägliche Update-Prüfungen lösen keinen Schreibzugriff auf den Flash-Speicher mehr aus.
+
+ 
 ## v1.2.1
 
 - Die horizontalen Trennlinien auf dem Display übernehmen die eingestellte Anzeigefarbe.
