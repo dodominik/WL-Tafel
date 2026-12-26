@@ -1,6 +1,11 @@
 # Changelog
 
  
+## v1.3.8
+
+- Nachtmodus bleibt bei der Ersteinrichtung und nach dem Zurücksetzen standardmäßig von 00:00 bis 07:00 Uhr Wiener Zeit aktiv. Beim Speichern ohne Nachtmodus-Angaben bleibt die aktuelle Einstellung erhalten.
+
+ 
 ## v1.3.7
 
 - Das Quadrat für „Abfahrt jetzt“ wechselt jede Sekunde zwischen unten links und oben rechts.
