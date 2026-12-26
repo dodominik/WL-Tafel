@@ -1,6 +1,12 @@
 # Changelog
 
  
+## v1.4.7
+
+- Einheitliche Abstände und fett hervorgehobene Feldnamen in der WLAN-Einrichtung, beim Hinzufügen von Verbindungen und in den Einstellungen.
+- Der Suchstatus steht direkt am WLAN-Suchbutton. Das WLAN-Namensfeld bleibt beim Suchen an seiner Position. Das Dropdown zeigt „Netzwerk wählen“ ohne zusätzliche Überschrift.
+
+ 
 ## v1.4.6
 
 - Einstellungsnamen stehen fett. Unterpunkte und Skalenbeschriftungen bleiben normal. Der Laufschriftregler zeigt wieder sieben Strichmarkierungen.
