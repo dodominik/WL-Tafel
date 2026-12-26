@@ -1,6 +1,13 @@
 # Changelog
 
  
+## v1.5.3
+
+- Alle Bereiche starten geschlossen. Der WLAN-Status steht in Klammern.
+- Fünf Sekunden Druck auf die Spitze löschen das gespeicherte WLAN und starten die Einrichtung. Verbindungen und übrige Einstellungen bleiben erhalten.
+- Die Anzeigepalette umfasst jetzt 20 Farben mit kräftigeren Signalfarben und sanfteren Farbtönen.
+
+ 
 ## v1.5.2
 
 - Reguläre Firmware ohne Testmeldungen. Bei einer betroffenen Verbindung steht im Zeitfeld „Störung“. Fehlende Abfahrtsdaten werden zweizeilig angezeigt. WLAN-Probleme bleiben am blauen Punkt erkennbar.
