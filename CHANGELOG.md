@@ -1,6 +1,13 @@
 # Changelog
 
  
+## v1.5.0
+
+- Pro Verbindung lässt sich eine Gehzeit einstellen. Die Tafel zeigt nur Abfahrten ab dieser Mindestzeit.
+- Original-Zielnamen und „Gehzeit“ stehen fett. Der Abstand unter der WLAN-Suche ist vor der ersten Suche kleiner. Die Fußzeile enthält © Dominik Kovacs.
+- Die Firmware nutzt Antworten für mehrere Verbindungen am selben Haltepunkt gemeinsam. Beim Ändern der Anzeigeeinstellungen bleiben die zuletzt geladenen Abfahrtsdaten erhalten.
+
+ 
 ## v1.4.7
 
 - Einheitliche Abstände und fett hervorgehobene Feldnamen in der WLAN-Einrichtung, beim Hinzufügen von Verbindungen und in den Einstellungen.
