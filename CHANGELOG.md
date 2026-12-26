@@ -1,6 +1,12 @@
 # Changelog
 
  
+## v1.4.4
+
+- Schieber reagieren auf waagerechtes Ziehen ab dem Griff. Kontrollkästchen reagieren auf direktes Antippen. Senkrechtes Wischen bleibt zum Scrollen verfügbar.
+- Innerhalb jeder Favoritengruppe sind die Verbindungen auf dem Display und im Web alphabetisch nach Stationsnamen geordnet.
+
+ 
 ## v1.4.3
 
 - Kurz auf den Taster GPIO 14 drücken, um tagsüber und im Nachtmodus zur nächsten Seite zu blättern. Langes Drücken öffnet weiterhin den Hotspot.
