@@ -1,6 +1,11 @@
 # Changelog
 
  
+## v1.2.1
+
+- Die horizontalen Trennlinien auf dem Display übernehmen die eingestellte Anzeigefarbe.
+
+ 
 ## v1.2.0
 
 - Drei farbige Favoritengruppen lassen sich als gemeinsame Kacheln zwischen einzelnen Verbindungen verschieben. In jeder Gruppe steht die nächste Abfahrt zuerst.
