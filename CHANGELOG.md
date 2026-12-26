@@ -1,6 +1,12 @@
 # Changelog
 
  
+## v1.4.1
+
+- Aktive Störungsmeldungen ersetzen die Abfahrtszeiten. Die Richtung bleibt sichtbar. Längere Texte erscheinen auf bis zu zwei Zeilen mit Laufschrift.
+- Der Einrichtungs-Hotspot heißt WL-Tafel. Der Einrichtungsbildschirm zeigt größere Zugangsdaten und unterstützt wl-tafel.local auch am Hotspot.
+
+ 
 ## v1.4.0
 
 - Der Einrichtungsbildschirm zeigt die WLAN-Zugangsdaten als QR-Code und als Text. Im Web stehen gefundene 2,4-GHz-Netze in einer Auswahlliste.
