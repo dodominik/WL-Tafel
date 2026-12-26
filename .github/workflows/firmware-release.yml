@@ -26,7 +26,7 @@ jobs:
           awk '/^## /{if (++sections > 1) exit; next} sections' CHANGELOG.md > "$RUNNER_TEMP/notes.md"
           temporary_tag=v1.5.2
           temporary_notes=$(gh release view "$temporary_tag" --json body --jq .body 2>/dev/null || true)
-          if [[ "$tag" == "$temporary_tag" && "$temporary_notes" == *WL-TAFEL-TEMP-DIAGNOSTIC* ]]; then
+          if [[ "$tag" == "$temporary_tag" && "$temporary_notes" == *WL-TAFEL-TEMP-* ]]; then
             gh release delete "$temporary_tag" --cleanup-tag --yes
           fi
           if ! gh release view "$tag" >/dev/null 2>&1; then
@@ -36,7 +36,7 @@ jobs:
             gh release upload "$tag" "$asset" --clobber
             gh release edit "$tag" --draft=false --latest --notes-file "$RUNNER_TEMP/notes.md"
           fi
-          if [[ "$temporary_notes" == *WL-TAFEL-TEMP-DIAGNOSTIC* ]]; then
+          if [[ "$temporary_notes" == *WL-TAFEL-TEMP-* ]]; then
             if [[ "$tag" != "$temporary_tag" ]]; then
               gh release delete "$temporary_tag" --cleanup-tag --yes
             fi
