@@ -28,4 +28,7 @@ jobs:
             tag="v1.0.$i"
             archive_release "$tag" archive/WL_tafel_firmware_${tag}_{OTA,USB}.bin
           done
-          gh release upload v1.0.11 archive/WL_tafel_firmware_v1.0.11_USB.bin --clobber
+          archive_release v1.1.0 archive/WL_tafel_firmware_v1.1.0_{OTA,USB}.bin
+          gh release edit v1.1.0 --latest=false --title "WL-Tafel v1.1.0" --notes "Erste Version mit GitHub-Updates und Changelog im Konfigurator. Entspricht der früheren v1.0.11. Für die HTTP-1.1-Korrektur v1.1.1 verwenden."
+          gh release edit v1.0.11 --title "WL-Tafel v1.0.11 · ersetzt durch v1.1.0"
+          gh release edit v1.0.12 --title "WL-Tafel v1.0.12 · ersetzt durch v1.1.1"
