@@ -1,6 +1,11 @@
 # Changelog
 
  
+## v1.5.2
+
+- Reguläre Firmware ohne Testmeldungen. Bei einer betroffenen Verbindung steht im Zeitfeld „Störung“. Fehlende Abfahrtsdaten werden zweizeilig angezeigt. WLAN-Probleme bleiben am blauen Punkt erkennbar.
+
+ 
 ## v1.5.1
 
 - Der Web-Konfigurator hat einen Button „Anleitung“. Die Tafel stellt die eigene, auch am Einrichtungs-Hotspot verfügbare Anleitungsseite bereit.
