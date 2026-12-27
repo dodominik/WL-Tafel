@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.7.0
+
+- Um 03:00 Uhr Wiener Zeit prüft die Tafel in allen Betriebsarten die Firmware und lädt den Stationskatalog. Im Schlafmodus bleibt das Display dabei dunkel. Die automatische Installation ist optional. Die Stationssuche bietet bei fehlendem aktuellem Katalog eine Aktualisierung an.
+- Text im Abfahrtsfeld erhält geglättete Bitmap-Schriften. Buchstaben und Ziffern in Liniennummern werden auf dieselbe Höhe ausgerichtet.
+- S-Bahn-Linien bekommen ihr Symbol. Konfigurator und Anleitung nennen die Abfahrtsquellen.
+
  
 ## v1.6.0
 
