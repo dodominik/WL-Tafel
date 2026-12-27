@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.7.1
+
+- Eigene Anzeigenamen stehen beim Bearbeiten fett, der Originalname ist durchgestrichen. Standardnamen erscheinen im Eingabefeld hellgrau.
+
 ## v1.7.0
 
 - Um 03:00 Uhr Wiener Zeit prüft die Tafel in allen Betriebsarten die Firmware und lädt den Stationskatalog. Im Schlafmodus bleibt das Display dabei dunkel. Die automatische Installation ist optional. Die Stationssuche bietet bei fehlendem aktuellem Katalog eine Aktualisierung an.
