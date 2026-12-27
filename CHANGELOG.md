@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.7.3
+
+- Anleitung zur Update-Prüfung beim Neustart und zum Zurücksetzen eigener Anzeigenamen ergänzt.
+
 ## v1.7.2
 
 - Bei aktivierten automatischen Updates prüft die Tafel auch nach einem Neustart auf neue Firmware.
