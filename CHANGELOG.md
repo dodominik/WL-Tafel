@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.7.4
+
+- Einstellbare Nachtmodus-Helligkeit mit der normalen Helligkeit als Obergrenze.
+
 ## v1.7.3
 
 - Anleitung zur Update-Prüfung beim Neustart und zum Zurücksetzen eigener Anzeigenamen ergänzt.
