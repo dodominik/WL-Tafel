@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.7.2
+
+- Bei aktivierten automatischen Updates prüft die Tafel auch nach einem Neustart auf neue Firmware.
+
 ## v1.7.1
 
 - Eigene Anzeigenamen stehen beim Bearbeiten fett, der Originalname ist durchgestrichen. Standardnamen erscheinen im Eingabefeld hellgrau.
