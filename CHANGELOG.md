@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.8.6
+
+- Der allgemeine Hinweis zur Adresse im Heimnetz ist am Einrichtungs-Hotspot ausgeblendet.
+
 ## v1.8.5
 
 - Taster-Rückfragen vertikal zentriert. Die Rückfrage zum WLAN-Reset erscheint nach acht Sekunden, die zum Werksreset nach 15 Sekunden.
