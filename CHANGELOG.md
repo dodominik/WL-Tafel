@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.7.5
+
+- WLAN-Einrichtung und Anleitung nennen die Zugangsdaten für die Web-Anmeldung im Heimnetz.
+
 ## v1.7.4
 
 - Einstellbare Nachtmodus-Helligkeit mit der normalen Helligkeit als Obergrenze.
