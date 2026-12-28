@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.8.1
+
+- WLAN-Suche mit längerer Kanalprüfung und automatischer Wiederholung bei leerem Ergebnis oder Scanfehler.
+- Nach erfolgreicher WLAN-Verbindung fordert die Einrichtung zum Wechsel ins Heimnetz auf und schließt den Hotspot. Bis zum ersten Speichern zeigt das Display einen eingerahmten Hinweis zum Abschluss der Einrichtung im Web.
+
 ## v1.8.0
 
 - Individuelle, umbenennbare Tafelnamen mit eigener .local-Adresse. Die Ersteinrichtung zeigt die Adresse an.
