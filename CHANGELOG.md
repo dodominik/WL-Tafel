@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.9.0
+
+- Individueller Hotspot- und Web-Benutzername, einstellbares Web-Passwort und dynamischer WLAN-QR-Code.
+- Zugangsdaten am Display bleiben bis zu fünf Minuten sichtbar. Überarbeitete Zeilenabstände, eigener Hinweis nach WLAN-Verbindung und abgesetzte Kategorien in den Einstellungen.
+
 ## v1.8.9
 
 - Bestätigungen erscheinen am jeweiligen Button. Beim Import nennt die Rückfrage abweichende Tafelnamen.
