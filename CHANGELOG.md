@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.9.3
+
+- Die Uhr kann den per DHCP angebotenen Zeitserver im Heim-WLAN verwenden.
+- Hellgrüne Rahmen um die Einstellungsgruppen. Tageshelligkeit und Nachtmodus sowie Tafelname und Web-Passwort sind zusammengefasst.
+
 ## v1.9.2
 
 - „Web Interface“ steht im Hinweisrahmen in einer eigenen Zeile. Die Firmware-Version bleibt auch unter dem Hinweisrahmen sichtbar.
