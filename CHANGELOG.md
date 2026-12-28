@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.8.2
+
+- Die Spitze zeigt nach 3, 10 und 20 Sekunden Rückfragen für WLAN-Zugangsdaten, WLAN-Reset und Werksreset. Loslassen bestätigt die angezeigte Aktion.
+
 ## v1.8.1
 
 - WLAN-Suche mit längerer Kanalprüfung und automatischer Wiederholung bei leerem Ergebnis oder Scanfehler.
