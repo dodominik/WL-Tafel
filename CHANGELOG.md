@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.9.2
+
+- „Web Interface“ steht im Hinweisrahmen in einer eigenen Zeile. Die Firmware-Version bleibt auch unter dem Hinweisrahmen sichtbar.
+
 ## v1.9.1
 
 - Firmware-Version unter dem WLAN-QR-Code und automatische Einrichtungsseite für Geräte mit Hotspot-Erkennung.
