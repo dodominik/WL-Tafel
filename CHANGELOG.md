@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.8.4
+
+- Am Einrichtungs-Hotspot zeigt die Webseite die WLAN-Einrichtung und unten die Anleitung. Der vollständige Konfigurator ist im Heimnetz verfügbar.
+
 ## v1.8.3
 
 - Rückfragen am Taster erfordern nach dem Loslassen einen zweiten kurzen Druck innerhalb von fünf Sekunden. Ein kurzer Druck schließt die Zugangsdaten.
