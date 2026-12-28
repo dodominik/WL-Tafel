@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.8.7
+
+- Neue Standardwerte für die nächste Abfahrt, 80 Prozent Helligkeit und 30 Prozent im Nachtmodus. Der Schlafmodus ist von 01:00 bis 05:00 Uhr aktiviert.
+
 ## v1.8.6
 
 - Der allgemeine Hinweis zur Adresse im Heimnetz ist am Einrichtungs-Hotspot ausgeblendet.
