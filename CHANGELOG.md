@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.9.4
+
+- Die Abfahrtsanzeige der Wiener Linien berechnet die Restzeit mit derselben über WLAN synchronisierten Uhr wie Nachtmodus, Schlafmodus und Wartung.
+
 ## v1.9.3
 
 - Die Uhr kann den per DHCP angebotenen Zeitserver im Heim-WLAN verwenden.
