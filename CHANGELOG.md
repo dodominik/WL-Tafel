@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.8.3
+
+- Rückfragen am Taster erfordern nach dem Loslassen einen zweiten kurzen Druck innerhalb von fünf Sekunden. Ein kurzer Druck schließt die Zugangsdaten.
+
 ## v1.8.2
 
 - Die Spitze zeigt nach 3, 10 und 20 Sekunden Rückfragen für WLAN-Zugangsdaten, WLAN-Reset und Werksreset. Loslassen bestätigt die angezeigte Aktion.
