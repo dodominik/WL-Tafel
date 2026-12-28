@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.7.8
+
+- Schlafmodus mit voreingestellter Zeit von 01:00 bis 05:00 Uhr. Gespeicherte Schlafzeiten bleiben erhalten.
+- Animierte Fortschrittshinweise bei der WLAN-Suche und der Aktualisierung der Stationen.
+- Bei einer Störung wechseln Meldung und verfügbare Abfahrtszeiten im Sekundentakt.
+- Größere Statuspunkte für WLAN- und Datenfehler.
+
 ## v1.7.7
 
 - Nachtmodus-Regler unter den Uhrzeiten. Die Skala endet bei 100 Prozent, der Regler stoppt bei der normalen Helligkeit.
