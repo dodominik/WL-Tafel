@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.8.9
+
+- Bestätigungen erscheinen am jeweiligen Button. Beim Import nennt die Rückfrage abweichende Tafelnamen.
+
 ## v1.8.8
 
 - Der Seitenwechsel erfolgt standardmäßig alle vier Sekunden.
