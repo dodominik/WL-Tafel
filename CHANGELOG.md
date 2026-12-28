@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.7.7
+
+- Nachtmodus-Regler unter den Uhrzeiten. Die Skala endet bei 100 Prozent, der Regler stoppt bei der normalen Helligkeit.
+
 ## v1.7.6
 
 - Die Ersteinrichtung zeigt WLAN- und Web-Anmeldung getrennt auf dem Display, inklusive Ersatzadresse 10.77.0.1. Die Web-Zugangsdaten stehen weiterhin in der Anleitung.
