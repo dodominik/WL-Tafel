@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.7.6
+
+- Die Ersteinrichtung zeigt WLAN- und Web-Anmeldung getrennt auf dem Display, inklusive Ersatzadresse 10.77.0.1. Die Web-Zugangsdaten stehen weiterhin in der Anleitung.
+
 ## v1.7.5
 
 - WLAN-Einrichtung und Anleitung nennen die Zugangsdaten für die Web-Anmeldung im Heimnetz.
