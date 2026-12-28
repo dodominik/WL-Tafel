@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.8.0
+
+- Individuelle, umbenennbare Tafelnamen mit eigener .local-Adresse. Die Ersteinrichtung zeigt die Adresse an.
+- Sicherungen enthalten Tafelnamen, Datum und Uhrzeit im Dateinamen. Beim Import einer fremden Sicherung erscheint ein Hinweis.
+
 ## v1.7.8
 
 - Schlafmodus mit voreingestellter Zeit von 01:00 bis 05:00 Uhr. Gespeicherte Schlafzeiten bleiben erhalten.
