@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.8.8
+
+- Der Seitenwechsel erfolgt standardmäßig alle vier Sekunden.
+
 ## v1.8.7
 
 - Neue Standardwerte für die nächste Abfahrt, 80 Prozent Helligkeit und 30 Prozent im Nachtmodus. Der Schlafmodus ist von 01:00 bis 05:00 Uhr aktiviert.
