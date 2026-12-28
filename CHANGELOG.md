@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.8.5
+
+- Taster-Rückfragen vertikal zentriert. Die Rückfrage zum WLAN-Reset erscheint nach acht Sekunden, die zum Werksreset nach 15 Sekunden.
+- Nach dem Wechsel ins Heim-WLAN zeigt der QR-Rahmen „Konfiguriere die WL-Tafel im Web Interface“.
+
 ## v1.8.4
 
 - Am Einrichtungs-Hotspot zeigt die Webseite die WLAN-Einrichtung und unten die Anleitung. Der vollständige Konfigurator ist im Heimnetz verfügbar.
