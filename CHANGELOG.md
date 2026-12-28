@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.9.1
+
+- Firmware-Version unter dem WLAN-QR-Code und automatische Einrichtungsseite für Geräte mit Hotspot-Erkennung.
+- Sicherungen enthalten den Tafelnamen nur zur Zuordnung im Dateinamen. Name und Passwort werden beim Import nicht übernommen.
+
 ## v1.9.0
 
 - Individueller Hotspot- und Web-Benutzername, einstellbares Web-Passwort und dynamischer WLAN-QR-Code.
