@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.13.0
+
+- Bei leerer Abfahrtsliste der Wiener Linien nutzt die Tafel den GTFS-Sollfahrplan einschließlich Verkehrstagen und Gehzeit.
+- Pro Verbindung lassen sich Laufschrift und zweizeilige Fahrtrichtung wählen. Das Gehzeitfeld ist schmaler und die Kästchen haben mehr Abstand.
+- Linienlogos stehen direkt neben der Nummer. Das Rollstuhlsymbol ist etwas größer.
+- Die Anleitung enthält den Link zum GitHub-Projekt.
+
 ## v1.12.0
 
 - Logos von U-Bahn, S-Bahn, Wiener Linien und Badner Bahn in Anzeigefarbe mit drei Vierteln der Linien-Schrifthöhe.
