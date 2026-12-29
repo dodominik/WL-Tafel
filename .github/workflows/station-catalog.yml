@@ -21,14 +21,16 @@ jobs:
       - uses: actions/checkout@v6
       - name: Katalog aus den öffentlichen Fahrplandaten erzeugen
         run: python3 catalog/refresh_catalog.py catalog/stations.json.gz
+      - name: Sollfahrplan aktualisieren
+        run: python3 catalog/timetable.py
       - name: Katalog bei Änderungen veröffentlichen
         run: |
-          if git diff --quiet -- catalog/stations.json.gz; then
+          if git diff --quiet -- catalog/stations.json.gz catalog/timetable.bin; then
             exit 0
           fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add catalog/stations.json.gz
+          git add catalog/stations.json.gz catalog/timetable.bin
           git commit -m 'Stationskatalog aktualisieren'
           git pull --rebase origin main
           git push origin HEAD:main
