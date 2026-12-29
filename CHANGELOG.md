@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.11.1
+
+- Normale Displayschrift bei jeder Zeilenzahl um rund zehn Prozent vergrößert. Die anderen Stufen passen sich daran an.
+
 ## v1.11.0
 
 - Einstellbar sind zwei bis fünf Linien pro Seite und fünf Schriftgrößen in 10-Prozent-Schritten. Die Schrift passt sich der Zeilenzahl an.
