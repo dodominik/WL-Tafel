@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.10.0
+
+- Die Badner Bahn erscheint als WLB. Pro Verbindung lässt sich zwischen Liniennummer, Logo oder beidem wählen.
+- Vier Schriftgrößen für Abfahrtszeit, Linie und Ziel. Die Stufe Normal ist etwas größer als die bisherige Displayschrift.
+
 ## v1.9.4
 
 - Die Abfahrtsanzeige der Wiener Linien berechnet die Restzeit mit derselben über WLAN synchronisierten Uhr wie Nachtmodus, Schlafmodus und Wartung.
