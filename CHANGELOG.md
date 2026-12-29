@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.11.0
+
+- Einstellbar sind zwei bis fünf Linien pro Seite und fünf Schriftgrößen in 10-Prozent-Schritten. Die Schrift passt sich der Zeilenzahl an.
+- Zeilen ohne horizontale Trennstriche und engerer Abstand zwischen den Abfahrtszeiten.
+
 ## v1.10.0
 
 - Die Badner Bahn erscheint als WLB. Pro Verbindung lässt sich zwischen Liniennummer, Logo oder beidem wählen.
