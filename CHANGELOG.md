@@ -1,5 +1,15 @@
 # Changelog
 
+## v1.11.3
+
+- Die linke Spalte richtet sich auf jeder Seite nach der breitesten sichtbaren Linienbezeichnung samt Logo, falls eines angezeigt wird. Bei kurzen Linien beginnt das Ziel dadurch weiter links.
+- Liniennummern stehen rechtsbündig. Für als barrierefrei gemeldete Fahrzeuge der Wiener Linien erscheint ein Rollstuhlsymbol von der Grundlinie bis zur halben Schrifthöhe.
+
+## v1.11.2
+
+- Liniennummern werden rechtsbündig angezeigt. Die Fahrtrichtung beginnt in jeder Zeile an derselben Stelle.
+- Für als barrierefrei gemeldete Fahrzeuge der Wiener Linien erscheint ein Rollstuhlsymbol neben der Linie. Es behält seine Proportionen und reicht von der Grundlinie bis zur halben Schrifthöhe.
+
 ## v1.11.1
 
 - Normale Displayschrift bei jeder Zeilenzahl um rund zehn Prozent vergrößert. Die anderen Stufen passen sich daran an.
