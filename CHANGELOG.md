@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.12.0
+
+- Logos von U-Bahn, S-Bahn, Wiener Linien und Badner Bahn in Anzeigefarbe mit drei Vierteln der Linien-Schrifthöhe.
+- Das Rollstuhlsymbol lässt sich pro Verbindung über „Barrierefrei“ ein- und ausblenden. Bei zwei Abfahrtszeiten wächst der Abstand zum Trennstrich mit der Schriftgröße.
+- Der Browser merkt sich die Anmeldung bis zu 24 Stunden. Nach einer Änderung von Name oder Passwort öffnet sich die aktuelle Webadresse automatisch.
+- Mehr Platz für WLAN-Status, Nachtmodus und Passwortfelder, größerer Farbpfeil und Teilstriche beim Schriftgrößenregler.
+
 ## v1.11.3
 
 - Die linke Spalte richtet sich auf jeder Seite nach der breitesten sichtbaren Linienbezeichnung samt Logo, falls eines angezeigt wird. Bei kurzen Linien beginnt das Ziel dadurch weiter links.
