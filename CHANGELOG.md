@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.13.2
+
+- Linien linksbündig und Rollstuhlsymbol auf 70 Prozent der Linien-Schrifthöhe vergrößert.
+- Optionale Trennlinien zwischen belegten Zeilen in der Anzeigefarbe.
+- Zweizeilige Ziele werden nur an Leerzeichen umgebrochen. Passt kein vollständiger Umbruch, läuft der Name durch.
+
 ## v1.13.1
 
 - Bei leerer S-Bahn-Anzeige sucht die Tafel in weiteren ÖBB-Fahrplanabfragen nach der nächsten passenden Fahrt. Gehzeit und gemeldete Ausfälle werden berücksichtigt.
