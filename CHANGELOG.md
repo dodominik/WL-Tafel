@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.14.0
+
+- Bimsi begrüßt dich mit einem QR-Code zur GitHub-Anleitung und einem Pfeil zum Taster. Während der Einrichtung beträgt die Helligkeit 100 Prozent.
+- Neun Schriftstufen von 80 bis 120 Prozent in Schritten von fünf Prozent. Bestehende Größen werden übernommen.
+- Nach automatischen Updates ab dieser Version erscheint eine Meldung mit QR-Code zum Changelog, im Schlafmodus erst beim Aufwachen. Kurzes Drücken schließt die Meldung.
+
 ## v1.13.3
 
 - Pro Verbindung eine oder zwei Abfahrtszeiten auswählen. Bestehende Verbindungen übernehmen die bisherige Auswahl, auch beim Import älterer Sicherungen.

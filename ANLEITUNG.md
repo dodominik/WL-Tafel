@@ -2,7 +2,7 @@
 
 ## 1. Mit dem WLAN verbinden
 
-1.  Auf dem Willkommensbildschirm führt der QR-Code zur Anleitung auf GitHub. Drücke kurz auf die Spitze rechts oben, um zur WLAN-Einrichtung zu gelangen.
+1.  Bimsi begrüßt dich bei der Ersteinrichtung und nach dem Zurücksetzen. Die Einrichtungsbildschirme leuchten mit 100 Prozent Helligkeit. Auf dem Willkommensbildschirm führt der QR-Code zur Anleitung auf GitHub. Drücke kurz auf die Spitze rechts oben, um zur WLAN-Einrichtung zu gelangen.
 2.  Scanne beim ersten Start den QR-Code auf der Tafel oder verbinde dein Handy mit dem am Display angezeigten WLAN, zum Beispiel **WL-Tafel-a3f2**. Das Display zeigt das Hotspot-Passwort, die beiden Adressen und die Zugangsdaten für die spätere Web-Anmeldung im Heimnetz. Bleib mit diesem WLAN verbunden, auch wenn dein Handy meldet, dass es keinen Internetzugang hat.
 3.  Nach dem Verbinden sollte sich die Einrichtungsseite automatisch öffnen. Falls sie ausbleibt, öffne im Browser die Adresse vom Display, zum Beispiel **wl-tafel-a3f2.local**. Jede Tafel erhält bei der Einrichtung einen automatisch erzeugten Namen. Falls sich der Name nicht auflösen lässt, nutze am Hotspot [10.77.0.1](http://10.77.0.1).
 4.  Am Einrichtungs-Hotspot findest du die WLAN-Einrichtung und unten die Anleitung. Wähle unter **WLAN** den Button **WLAN-Netze suchen**. Wähle dein 2,4‑GHz-Heimnetz oder gib den Namen manuell ein. Gib das WLAN-Passwort ein und tippe auf **Verbinden**.
