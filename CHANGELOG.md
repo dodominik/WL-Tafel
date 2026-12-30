@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.14.2
+
+- „Keine Abfahrtsdaten“ nutzt in beiden Abfahrtsmodi das breite Zeitfeld. Beide Zeilen haben dieselbe Schriftgröße.
+
 ## v1.14.1
 
 - Bei der Ersteinrichtung wechselt ein kurzer Druck auf die Spitze zwischen Bimsi und den aktuellen Zugangsdaten. Nach der WLAN-Verbindung erscheint automatisch die Adresse im Heimnetz.
