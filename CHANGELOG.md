@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.13.1
+
+- Bei leerer S-Bahn-Anzeige sucht die Tafel in weiteren ÖBB-Fahrplanabfragen nach der nächsten passenden Fahrt. Gehzeit und gemeldete Ausfälle werden berücksichtigt.
+- Die Badner Bahn nutzt den GTFS-Sollfahrplan auch bei fehlgeschlagener Monitorabfrage.
+- Anleitung zum Sollfahrplan ergänzt.
+
 ## v1.13.0
 
 - Bei leerer Abfahrtsliste der Wiener Linien nutzt die Tafel den GTFS-Sollfahrplan einschließlich Verkehrstagen und Gehzeit.
