@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.14.1
+
+- Bei der Ersteinrichtung wechselt ein kurzer Druck auf die Spitze zwischen Bimsi und den aktuellen Zugangsdaten. Nach der WLAN-Verbindung erscheint automatisch die Adresse im Heimnetz.
+- Kompaktere Willkommensgrafik, weniger Bildschirmzugriffe und weniger Arbeit bei inaktivem Taster.
+
 ## v1.14.0
 
 - Bimsi begrüßt dich mit einem QR-Code zur GitHub-Anleitung und einem Pfeil zum Taster. Während der Einrichtung beträgt die Helligkeit 100 Prozent.
