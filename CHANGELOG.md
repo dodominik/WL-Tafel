@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.13.3
+
+- Pro Verbindung eine oder zwei Abfahrtszeiten auswählen. Bestehende Verbindungen übernehmen die bisherige Auswahl, auch beim Import älterer Sicherungen.
+- Unter „Meine Tafel“ stehen „Anzeige:“ und „Abfahrten:“ direkt unter der Gehzeit. Die Fahrtrichtung nutzt den verfügbaren Platz jeder Zeile.
+
 ## v1.13.2
 
 - Linien linksbündig und Rollstuhlsymbol auf 70 Prozent der Linien-Schrifthöhe vergrößert.
